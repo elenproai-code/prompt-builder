@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Собери свой сильный промпт для ChatGPT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- HERO -->
+  <section class="hero">
+    <div class="eyebrow"><span class="dot"></span> Конструктор промптов</div>
+    <h1>Собери свой сильный промпт за 2 минуты</h1>
+    <p class="sub">Заполни поля — и получи готовый запрос для ChatGPT</p>
+    <button class="btn-primary" onclick="document.getElementById('formula').scrollIntoView({behavior:'smooth'})">Начать</button>
+    <div class="scroll-hint">
+      <span>Формула сильного промпта</span>
+      <span class="arrow"></span>
+    </div>
+  </section>
+
+  <!-- FORMULA -->
+  <section id="formula">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="right-plaque">💡 AI-подсказка</div>
+        <h2>Формула сильного промпта</h2>
+        <p>Пять элементов, которые помогают ChatGPT понять задачу и дать точный ответ.</p>
+      </div>
+
+      <div class="right-chain" id="rightChain">
+        <div class="right-card" data-step="1">
+          <div class="letter-badge">R<span class="icon">👤</span></div>
+          <div class="right-body">
+            <div class="right-name">ROLE <span>— Role</span></div>
+            <div class="right-desc">Кем должна быть нейросеть. Чем точнее роль, тем точнее ответ.</div>
+          </div>
+        </div>
+        <div class="right-arrow-v" data-arrow="1"></div>
+
+        <div class="right-card" data-step="2">
+          <div class="letter-badge">I<span class="icon">📄</span></div>
+          <div class="right-body">
+            <div class="right-name">INFORMATION <span>— Information</span></div>
+            <div class="right-desc">Контекст: кто вы, кто ваша аудитория и что важно учитывать.</div>
+          </div>
+        </div>
+        <div class="right-arrow-v" data-arrow="2"></div>
+
+        <div class="right-card" data-step="3">
+          <div class="letter-badge">G<span class="icon">🎯</span></div>
+          <div class="right-body">
+            <div class="right-name">GOAL <span>— Goal</span></div>
+            <div class="right-desc">Конкретная задача и нужный результат.</div>
+          </div>
+        </div>
+        <div class="right-arrow-v" data-arrow="3"></div>
+
+        <div class="right-card" data-step="4">
+          <div class="letter-badge">H<span class="icon">💡</span></div>
+          <div class="right-body">
+            <div class="right-name">HINTS <span>— Hints</span></div>
+            <div class="right-desc">Примеры, ограничения, ориентиры и чего избегать.</div>
+          </div>
+        </div>
+        <div class="right-arrow-v" data-arrow="4"></div>
+
+        <div class="right-card" data-step="5">
+          <div class="letter-badge">T<span class="icon">✍️</span></div>
+          <div class="right-body">
+            <div class="right-name">TONE <span>— Tone</span></div>
+            <div class="right-desc">Стиль, формат и структура ответа.</div>
+          </div>
+        </div>
+        <div class="right-arrow-v" data-arrow="5"></div>
+
+        <div class="right-card final" data-step="6">
+          <div class="letter-badge">✨</div>
+          <div class="right-body">
+            <div class="right-name">ИДЕАЛЬНЫЙ ПРОМПТ</div>
+            <div class="right-desc">Когда все элементы собраны, ChatGPT получает чёткое ТЗ.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="right-cta-wrap">
+        <button class="btn-primary" onclick="document.getElementById('form-section').scrollIntoView({behavior:'smooth'})">🚀 Собрать мой промпт</button>
+        <p class="right-cta-note">Заполни поля ниже — и получи готовый промпт, который можно сразу скопировать в ChatGPT.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM -->
+  <section id="form-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">Шаг 2</div>
+        <h2>Заполни поля</h2>
+        <p>Чем конкретнее ответы — тем точнее получится промпт.</p>
+      </div>
+
+      <div class="grid">
+        <div class="field">
+          <label>Кто должен отвечать?</label>
+          <div class="hint">Например: маркетолог, копирайтер, нутрициолог, коуч</div>
+          <input type="text" id="role" placeholder="Например: маркетолог">
+        </div>
+        <div class="field">
+          <label>Что нужно создать?</label>
+          <div class="hint">Например: пост, сценарий, контент-план, оффер</div>
+          <input type="text" id="task" placeholder="Например: пост">
+        </div>
+        <div class="field">
+          <label>Для кого?</label>
+          <div class="hint">Например: новички, эксперты, предприниматели</div>
+          <input type="text" id="audience" placeholder="Например: эксперты и предприниматели">
+        </div>
+        <div class="field">
+          <label>Где будет опубликовано?</label>
+          <div class="hint">Например: Telegram, VK, сайт</div>
+          <input type="text" id="platform" placeholder="Например: Telegram">
+        </div>
+        <div class="field">
+          <label>В каком стиле?</label>
+          <div class="hint">Например: просто, дружелюбно, экспертно</div>
+          <input type="text" id="style" placeholder="Например: просто, живо, без сложных терминов">
+        </div>
+        <div class="field">
+          <label>Какие ограничения?</label>
+          <div class="hint">Например: без воды, без клише, без канцелярита</div>
+          <input type="text" id="restrictions" placeholder="Например: без воды и клише">
+        </div>
+      </div>
+
+      <div class="field" style="margin-top:18px;">
+        <label>Какая цель результата?</label>
+        <div class="hint">Например: объяснить, вовлечь, продать, прогреть</div>
+        <input type="text" id="goal" placeholder="Например: показать пользу ChatGPT">
+      </div>
+
+      <!-- RESULT -->
+      <div class="result-card">
+        <div class="result-inner">
+          <div class="result-top">
+            <div class="label"><span class="blip"></span> Твой промпт</div>
+            <button class="copy-btn" id="copyBtn" onclick="copyPrompt()">Скопировать промпт</button>
+          </div>
+          <div id="promptOutput"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIP -->
+  <section>
+    <div class="wrap">
+      <div class="tip">💡 Совет: чем точнее вы описываете задачу, тем <b>сильнее</b> будет ответ ChatGPT.</div>
+    </div>
+  </section>
+
+  <footer>Собери промпт — и получи от ChatGPT то, что тебе действительно нужно.</footer>
+<script src="script.js"></script>
+</body>
+</html>
